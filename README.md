@@ -1,4 +1,4 @@
-# Forward Kinematics in 2D
+# Forward Kinematics
 
 This repository demonstrates the forward kinematics equations for a 2D robotic arm with two links. Forward kinematics calculates the position of the end effector based on joint angles and link lengths.
 
